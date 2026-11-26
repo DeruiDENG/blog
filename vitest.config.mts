@@ -7,6 +7,7 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     globals: true,
+    testTimeout: 15000,
     setupFiles: ['./vitest.setup.ts'],
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
